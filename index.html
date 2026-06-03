@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tropa de Elite PMES — Turma Definitiva | Início 06/06</title>
+<meta name="description" content="O curso mais direto ao ponto para a PMES Soldado 2026. Treinamentos diários, questões comentadas e método 100% focado na banca IDECAN. Turma começa 06/06.">
+<style>
+:root{
+  --verde-escuro:#1a3a1a;
+  --verde-medio:#2d6b2d;
+  --verde-claro:#3d8b3d;
+  --ouro:#c9a227;
+  --ouro-claro:#e8c547;
+  --preto:#0a0a0a;
+  --cinza-grafite:#2b2b2b;
+  --branco:#ffffff;
+  --vermelho:#c0392b;
+  --vermelho-claro:#e74c3c;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--preto);color:var(--branco);line-height:1.7;overflow-x:hidden}
+a{color:var(--ouro);text-decoration:none}
+strong{color:var(--ouro-claro)}
+.container{max-width:960px;margin:0 auto;padding:0 1.25rem}
+.container--narrow{max-width:720px;margin:0 auto;padding:0 1.25rem}
+
+/* ---- STICKY NAV ---- */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(10,10,10,0.97);border-bottom:2px solid var(--ouro);padding:.75rem 1.25rem;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{color:var(--ouro);font-weight:800;font-size:.95rem;letter-spacing:1px}
+.nav-cta{background:var(--ouro);color:var(--preto);font-weight:700;font-size:.8rem;padding:.45rem 1.1rem;border-radius:4px;letter-spacing:.5px;transition:.2s;white-space:nowrap}
+.nav-cta:hover{background:var(--ouro-claro);color:var(--preto)}
+
+/* ---- HERO ---- */
+#hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(150deg,#060d06 0%,#0f1f0f 50%,#060a06 100%);padding:100px 0 60px;position:relative;overflow:hidden}
+#hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(201,162,39,.07) 0%,transparent 70%)}
+.hero-label{display:inline-block;background:rgba(201,162,39,.15);border:1px solid rgba(201,162,39,.5);color:var(--ouro);font-size:.72rem;font-weight:700;letter-spacing:2.5px;padding:.35rem 1rem;border-radius:30px;text-transform:uppercase;margin-bottom:1.5rem}
+#hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;line-height:1.15;margin-bottom:1.25rem;letter-spacing:-.5px}
+#hero h1 .destaque{color:var(--ouro);display:block}
+.hero-sub{font-size:clamp(.95rem,2vw,1.15rem);color:rgba(220,235,220,.8);max-width:620px;margin-bottom:2rem;line-height:1.75}
+.hero-data{display:inline-flex;align-items:center;gap:.75rem;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.4);padding:.6rem 1.2rem;border-radius:6px;margin-bottom:2.5rem}
+.hero-data .ico{font-size:1.3rem}
+.hero-data strong{color:var(--ouro);font-size:1rem}
+.hero-data span{font-size:.85rem;color:rgba(220,235,220,.7)}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-principal{background:var(--ouro);color:var(--preto);font-weight:800;font-size:1.05rem;padding:1rem 2.2rem;border-radius:6px;letter-spacing:.5px;transition:.2s;display:inline-block;text-transform:uppercase}
+.btn-principal:hover{background:var(--ouro-claro);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,162,39,.35);color:var(--preto)}
+.btn-wpp{background:#25d366;color:#fff;font-weight:700;font-size:1rem;padding:.95rem 2rem;border-radius:6px;transition:.2s;display:inline-block}
+.btn-wpp:hover{background:#1ebe57;transform:translateY(-2px)}
+.hero-prova{margin-top:2.5rem;display:flex;gap:2rem;flex-wrap:wrap}
+.hp-item{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:rgba(200,220,200,.7)}
+.hp-item .check{color:var(--ouro);font-size:1rem}
+
+/* ---- SEÇÕES GERAIS ---- */
+section{padding:5rem 0}
+.section-tag{display:inline-block;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.3);color:var(--ouro);font-size:.7rem;font-weight:700;letter-spacing:2px;padding:.3rem .9rem;border-radius:20px;text-transform:uppercase;margin-bottom:1rem}
+.section-title{margin-bottom:3rem}
+.section-title h2{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;line-height:1.25}
+.section-title p{color:rgba(200,220,200,.7);font-size:1rem;margin-top:.75rem;max-width:620px}
+
+/* ---- PROBLEMA ---- */
+#problema{background:linear-gradient(180deg,#0a0a0a 0%,#0d120d 100%)}
+.prob-list{list-style:none;max-width:680px}
+.prob-list li{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:.95rem;color:rgba(220,220,220,.85);line-height:1.6}
+.prob-list li .ico{font-size:1.3rem;flex-shrink:0;margin-top:.1rem}
+.prob-list li:last-child{border-bottom:none}
+.caixa-dor{background:rgba(192,57,43,.08);border:1px solid rgba(192,57,43,.3);border-left:4px solid var(--vermelho-claro);border-radius:8px;padding:1.25rem 1.5rem;margin-top:2rem;max-width:680px}
+.caixa-dor p{color:rgba(230,210,210,.85);font-size:.95rem;line-height:1.7}
+.caixa-dor strong{color:#ff8080}
+
+/* ---- CIENCIA ---- */
+#ciencia{background:#0d120d}
+.ciencia-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:2rem}
+.ciencia-card{background:rgba(255,255,255,.03);border:1px solid rgba(201,162,39,.2);border-top:3px solid var(--ouro);border-radius:8px;padding:1.5rem}
+.ciencia-card .percentual{font-size:2.8rem;font-weight:900;color:var(--ouro);line-height:1;margin-bottom:.4rem}
+.ciencia-card h3{font-size:.9rem;font-weight:700;color:rgba(240,240,240,.9);margin-bottom:.6rem;text-transform:uppercase;letter-spacing:.5px}
+.ciencia-card p{font-size:.82rem;color:rgba(180,200,180,.7);line-height:1.6}
+.ciencia-card .fonte{font-size:.72rem;color:rgba(150,170,150,.55);margin-top:.75rem;font-style:italic}
+.ciencia-destaque{background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.25);border-radius:10px;padding:1.75rem;margin-top:2.5rem;max-width:700px}
+.ciencia-destaque p{font-size:1.05rem;color:rgba(230,235,230,.85);line-height:1.75}
+.ciencia-destaque strong{color:var(--ouro-claro)}
+
+/* ---- MÉTODO ---- */
+#metodo{background:linear-gradient(180deg,#0a0a0a 0%,#0d120d 100%)}
+.metodo-vs{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2rem}
+@media(max-width:600px){.metodo-vs{grid-template-columns:1fr}}
+.vs-col{border-radius:10px;padding:1.75rem;border:1px solid}
+.vs-col.ruim{background:rgba(192,57,43,.06);border-color:rgba(192,57,43,.25)}
+.vs-col.bom{background:rgba(45,107,45,.08);border-color:rgba(45,107,45,.35)}
+.vs-col h3{font-size:.85rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:1.25rem;padding-bottom:.75rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.vs-col.ruim h3{color:#e05050}
+.vs-col.bom h3{color:#5ec878}
+.vs-item{display:flex;gap:.75rem;align-items:flex-start;margin-bottom:.75rem;font-size:.88rem;line-height:1.5;color:rgba(210,220,210,.8)}
+.vs-item .ic{flex-shrink:0;margin-top:.1rem}
+.vs-col.ruim .ic{color:#e05050}
+.vs-col.bom .ic{color:#5ec878}
+
+/* ---- TREINAMENTO DIARIO ---- */
+#diario{background:#0d120d}
+.dia-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin-top:2rem}
+.dia-card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:8px;padding:1.5rem;transition:.2s}
+.dia-card:hover{border-color:rgba(201,162,39,.3);background:rgba(201,162,39,.04)}
+.dia-card .step{display:inline-block;background:var(--ouro);color:var(--preto);font-weight:900;font-size:.8rem;width:28px;height:28px;border-radius:50%;text-align:center;line-height:28px;margin-bottom:.75rem}
+.dia-card h3{font-size:.9rem;font-weight:700;color:rgba(240,240,240,.9);margin-bottom:.5rem}
+.dia-card p{font-size:.82rem;color:rgba(180,200,180,.65);line-height:1.6}
+.badge-exclusivo{display:inline-block;background:rgba(201,162,39,.15);border:1px solid rgba(201,162,39,.4);color:var(--ouro);font-size:.72rem;font-weight:700;padding:.25rem .7rem;border-radius:10px;margin-top:.6rem}
+
+/* ---- INCLUSO ---- */
+#incluso{background:linear-gradient(180deg,#0a0a0a 0%,#0d130d 100%)}
+.incluso-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:2rem}
+.inc-item{display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06);border-radius:8px;padding:1.1rem 1.25rem}
+.inc-item .ico{font-size:1.5rem;flex-shrink:0}
+.inc-item h4{font-size:.9rem;font-weight:700;color:rgba(240,240,240,.9);margin-bottom:.2rem}
+.inc-item p{font-size:.8rem;color:rgba(180,200,180,.65);line-height:1.5}
+.inc-destaque{background:rgba(201,162,39,.08);border:1px solid rgba(201,162,39,.3)!important}
+
+/* ---- OBJECOES ---- */
+#objecoes{background:#0d120d}
+.objecao-list{max-width:700px}
+.obj-item{border:1px solid rgba(255,255,255,.07);border-radius:8px;margin-bottom:1rem;overflow:hidden}
+.obj-pergunta{background:rgba(255,255,255,.03);padding:1rem 1.25rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:.9rem;font-weight:600;color:rgba(230,230,230,.9)}
+.obj-pergunta:hover{background:rgba(201,162,39,.07)}
+.obj-pergunta .ico{color:var(--ouro);font-size:.9rem;transition:.3s}
+.obj-resposta{padding:1rem 1.25rem 1.25rem;font-size:.88rem;color:rgba(190,210,190,.8);line-height:1.7;display:none}
+.obj-resposta strong{color:var(--ouro-claro)}
+
+/* ---- URGENCIA ---- */
+#urgencia{background:linear-gradient(135deg,#1a0000 0%,#0d0d00 50%,#001a00 100%);padding:4rem 0;text-align:center;border-top:1px solid rgba(201,162,39,.2);border-bottom:1px solid rgba(201,162,39,.2)}
+.urg-tag{display:inline-block;background:rgba(192,57,43,.2);border:1px solid rgba(192,57,43,.5);color:#ff7070;font-size:.7rem;font-weight:700;letter-spacing:2px;padding:.3rem .9rem;border-radius:20px;text-transform:uppercase;margin-bottom:1rem}
+#urgencia h2{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;margin-bottom:1rem}
+#urgencia p{color:rgba(210,220,210,.7);font-size:.95rem;max-width:580px;margin:0 auto 2rem}
+.countdown-wrap{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem}
+.count-box{background:rgba(255,255,255,.05);border:1px solid rgba(201,162,39,.3);border-radius:8px;padding:.75rem 1.25rem;text-align:center;min-width:80px}
+.count-box .num{font-size:2rem;font-weight:900;color:var(--ouro);display:block;line-height:1}
+.count-box .label{font-size:.65rem;color:rgba(200,200,200,.6);text-transform:uppercase;letter-spacing:1px}
+.vagas-bar-wrap{max-width:400px;margin:0 auto 2rem}
+.vagas-label{font-size:.82rem;color:rgba(200,200,200,.7);margin-bottom:.5rem}
+.vagas-bar{height:10px;background:rgba(255,255,255,.08);border-radius:5px;overflow:hidden}
+.vagas-fill{height:100%;background:linear-gradient(90deg,var(--ouro),#ff9900);border-radius:5px;width:78%}
+
+/* ---- PRECO/CTA ---- */
+#cta-final{background:linear-gradient(160deg,#060d06 0%,#0f1a0f 60%,#060d06 100%);padding:5rem 0;text-align:center}
+.preco-box{display:inline-block;margin:1.5rem 0}
+.preco-de{font-size:1.1rem;color:rgba(200,200,200,.45);text-decoration:line-through;margin-bottom:.3rem}
+.preco-por{font-size:3.8rem;font-weight:900;color:var(--ouro);line-height:1}
+.preco-por sup{font-size:1.5rem;vertical-align:super}
+.preco-parcela{font-size:.82rem;color:rgba(200,215,200,.6);margin-top:.35rem}
+.cta-btns{display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;margin:2rem 0}
+.cta-seguro{display:flex;gap:1.5rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem}
+.seg-item{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:rgba(180,200,180,.6)}
+.cta-garantia{max-width:560px;margin:2.5rem auto 0;background:rgba(45,107,45,.08);border:1px solid rgba(45,107,45,.3);border-radius:10px;padding:1.5rem;text-align:center}
+.cta-garantia h4{color:#5ec878;font-size:.9rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:.6rem}
+.cta-garantia p{font-size:.85rem;color:rgba(190,210,190,.75);line-height:1.65}
+
+/* ---- FAQ ---- */
+#faq{background:#0a0a0a;padding:4rem 0}
+
+/* ---- FOOTER ---- */
+footer{background:#050a05;border-top:2px solid rgba(201,162,39,.25);padding:2rem 0;text-align:center}
+footer p{font-size:.78rem;color:rgba(180,200,180,.5)}
+
+/* ---- UTILS ---- */
+.text-ouro{color:var(--ouro)}
+.text-center{text-align:center}
+.mt-1{margin-top:1rem}
+.mt-2{margin-top:2rem}
+@media(max-width:700px){
+  #hero{padding:90px 0 50px}
+  .hero-btns{flex-direction:column}
+  .btn-principal,.btn-wpp{text-align:center}
+  .cta-btns{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">⚔️ TROPA DE ELITE · PMES 2026</div>
+  <a href="https://pag.ae/81RpCTE65" target="_blank" class="nav-cta">🎖 GARANTIR VAGA</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container">
+    <div class="hero-label">🗓️ Turma começa 06 de junho · Vagas limitadas</div>
+    <h1>Você vai estudar<br>do jeito errado<br><span class="destaque">ou do jeito que aprova?</span></h1>
+    <p class="hero-sub">O Curso Tropa de Elite é a preparação mais direta, mais inteligente e mais focada para o concurso da <strong>Polícia Militar do Espírito Santo — Soldado 2026</strong>. Um treinamento novo todo dia. Método validado. Banca IDECAN na veia.</p>
+    <div class="hero-data">
+      <span class="ico">📅</span>
+      <div><strong>Turma Definitiva · 06/06/2026</strong><br><span>Início imediato após confirmação do pagamento</span></div>
+    </div>
+    <div class="hero-btns">
+      <a href="https://pag.ae/81RpCTE65" target="_blank" class="btn-principal">🎖 QUERO MINHA VAGA AGORA — R$ 200</a>
+      <a href="https://wa.me/5585998594643" target="_blank" class="btn-wpp">💬 Falar com o Professor</a>
+    </div>
+    <div class="hero-prova">
+      <div class="hp-item"><span class="check">✔</span> 100% focado na PMES</div>
+      <div class="hp-item"><span class="check">✔</span> Banca IDECAN</div>
+      <div class="hp-item"><span class="check">✔</span> Treinamento diário</div>
+      <div class="hp-item"><span class="check">✔</span> Questões comentadas</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section id="problema">
+  <div class="container">
+    <div class="section-tag">⚠️ O problema</div>
+    <div class="section-title">
+      <h2>Por que a maioria dos candidatos<br>estuda muito e aprova pouco?</h2>
+      <p>Não é falta de esforço. É falta de método. Veja o que está travando a sua preparação:</p>
+    </div>
+    <ul class="prob-list">
+      <li>
+        <span class="ico">🎬</span>
+        <div><strong style="color:#ff8080">Videoaulas intermináveis que não ficam na cabeça.</strong> Você assiste 2, 3, 4 horas de aula, sente que aprendeu — e na hora da questão a memória simplesmente apaga. Isso tem nome: é a <em>ilusão de fluência</em>. Assistir não é aprender.</div>
+      </li>
+      <li>
+        <span class="ico">📚</span>
+        <div><strong style="color:#ff8080">Apostilas de 500 páginas sobre "tudo".</strong> Material genérico feito para qualquer concurso, cheio de conteúdo que nunca vai cair na sua prova. Você perde semanas em coisas que a IDECAN não cobra.</div>
+      </li>
+      <li>
+        <span class="ico">🗓️</span>
+        <div><strong style="color:#ff8080">Estudar sem cronograma ou direção clara.</strong> Cada dia é uma aventura: ora você está no direito penal, ora na história, ora perdido no Instagram. Sem constância, o conhecimento não se consolida.</div>
+      </li>
+      <li>
+        <span class="ico">🔁</span>
+        <div><strong style="color:#ff8080">Revisão zero.</strong> A maioria dos candidatos não revisa. Lê o conteúdo uma vez, acha que aprendeu e avança. A ciência mostra que sem revisão espaçada, perdemos até <strong style="color:#ff8080">80% do que aprendemos em 24 horas</strong>.</div>
+      </li>
+      <li>
+        <span class="ico">🎯</span>
+        <div><strong style="color:#ff8080">Nenhum foco específico na banca.</strong> A IDECAN tem um estilo muito particular de cobrar. Palavras extremas, textos de apoio, pegadinhas sutis. Quem treina com material genérico chega na prova sem reconhecer o padrão.</div>
+      </li>
+    </ul>
+    <div class="caixa-dor">
+      <p>O resultado? Candidatos que estudam por meses, chegam na prova achando que estão preparados — e ficam de fora por 2 ou 3 pontos. <strong>Não por falta de inteligência. Por falta do método certo.</strong> Isso é o que o Tropa de Elite existe para mudar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CIÊNCIA DO APRENDIZADO -->
+<section id="ciencia">
+  <div class="container">
+    <div class="section-tag">🧠 Ciência do Aprendizado</div>
+    <div class="section-title">
+      <h2>A ciência prova: o jeito<br>que você estuda importa mais<br>do que quanto você estuda</h2>
+      <p>Não é opinião — é pesquisa publicada nas principais universidades do mundo. O Tropa de Elite é construído sobre esses pilares:</p>
+    </div>
+    <div class="ciencia-grid">
+      <div class="ciencia-card">
+        <div class="percentual">80%</div>
+        <h3>Curva do Esquecimento</h3>
+        <p>Hermann Ebbinghaus demonstrou que perdemos cerca de 80% do que aprendemos nas primeiras 24 horas — se não houver nenhuma revisão ativa.</p>
+        <div class="fonte">Fonte: Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em> — Universidade de Berlim.</div>
+      </div>
+      <div class="ciencia-card">
+        <div class="percentual">+200%</div>
+        <h3>Efeito de Testagem</h3>
+        <p>Responder questões melhora a retenção de longo prazo em até 200% comparado a reler o conteúdo passivamente. <strong>Questionar é mais poderoso que ler.</strong></p>
+        <div class="fonte">Fonte: Roediger & Karpicke (2006). <em>Test-Enhanced Learning</em> — Psychological Science.</div>
+      </div>
+      <div class="ciencia-card">
+        <div class="percentual">3×</div>
+        <h3>Prática Distribuída</h3>
+        <p>Estudar em sessões curtas e diárias é até 3 vezes mais eficaz do que "maratonas" de estudo esporádicas. Constância bate intensidade.</p>
+        <div class="fonte">Fonte: Cepeda et al. (2006). <em>Distributed Practice</em> — Psychological Bulletin.</div>
+      </div>
+      <div class="ciencia-card">
+        <div class="percentual">1,5×</div>
+        <h3>Aprendizado Ativo</h3>
+        <p>Estudantes em metodologias ativas (que resolvem problemas e questões) têm taxa de reprovação 1,5x menor do que em aulas expositivas passivas.</p>
+        <div class="fonte">Fonte: Freeman et al. (2014). <em>Active Learning</em> — PNAS, Harvard/MIT.</div>
+      </div>
+    </div>
+    <div class="ciencia-destaque">
+      <p>🔬 Conclusão direta: <strong>assistir videoaula é o método com menor retorno científico comprovado.</strong> O cérebro humano retém conhecimento através de <strong>recuperação ativa, repetição espaçada e prática com feedback imediato</strong> — exatamente o que o Tropa de Elite entrega todo dia.</p>
+    </div>
+  </div>
+</section>
+<!-- METODO VS -->
+<section id="metodo">
+  <div class="container">
+    <div class="section-tag">⚔️ O Método</div>
+    <div class="section-title">
+      <h2>Tropa de Elite vs. O jeito<br>que todo mundo estuda</h2>
+      <p>Veja por que candidatos que treinam com método aprovam mais do que candidatos que apenas assistem aulas.</p>
+    </div>
+    <div class="metodo-vs">
+      <div class="vs-col ruim">
+        <h3>❌ Estudo tradicional (videoaulas)</h3>
+        <div class="vs-item"><span class="ic">✗</span><span>Horas de vídeo com conteúdo genérico que nunca vai cair na sua prova</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Você assiste, sente que entendeu — e na questão não lembra nada (ilusão de fluência)</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Material igual para PMES, PF, PRF, PC-SP — sem foco no seu edital</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Sem cronograma definido: cada dia você decide o que estudar (e acaba não estudando)</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Sem revisão espaçada — conteúdo estudado hoje é esquecido em 48h</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Nenhum treinamento específico para o estilo de questão da IDECAN</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Professor que não conhece a banca — não sabe o que ela vai cobrar de verdade</span></div>
+        <div class="vs-item"><span class="ic">✗</span><span>Resultado: estudou muito, chegou na prova perdido, ficou de fora por pouco</span></div>
+      </div>
+      <div class="vs-col bom">
+        <h3>✅ Tropa de Elite (treinamento diário)</h3>
+        <div class="vs-item"><span class="ic">✓</span><span>Todo dia um treinamento novo — conteúdo 100% mapeado do edital PMES 2026</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Você pratica resolvendo questões — recuperação ativa que grava o conteúdo de verdade</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Material criado exclusivamente para a PMES Soldado — zero desperdício de tempo</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Cronograma definido: você acorda sabendo exatamente o que estudar naquele dia</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Revisões estratégicas embutidas no método — seu cérebro consolida o conhecimento</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Gabarito 100% comentado no padrão exato da IDECAN — você aprende a pensar como a banca</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Professor que estudou a banca a fundo — entrega o que a IDECAN realmente cobra</span></div>
+        <div class="vs-item"><span class="ic">✓</span><span>Resultado: constância, direção e pontuação alta na prova</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TREINAMENTO DIÁRIO -->
+<section id="diario">
+  <div class="container">
+    <div class="section-tag">📅 Como funciona</div>
+    <div class="section-title">
+      <h2>Um treinamento novo.<br>Todo. Santo. Dia.</h2>
+      <p>Enquanto outros candidatos assistem videoaulas tentando "absorver tudo de uma vez", você acorda com um treinamento pronto, entra direto no treino e sai na frente. Assim funciona:</p>
+    </div>
+    <div class="dia-grid">
+      <div class="dia-card">
+        <div class="step">1</div>
+        <h3>Teoria Cirúrgica</h3>
+        <p>Resumo estratégico do conteúdo do dia — sem enrolação, só o que a IDECAN cobra. Leitura de 10 a 15 minutos no máximo.</p>
+        <span class="badge-exclusivo">📖 Sem videoaulas intermináveis</span>
+      </div>
+      <div class="dia-card">
+        <div class="step">2</div>
+        <h3>Mapas Mentais Visuais</h3>
+        <p>Diagrama visual com os gatilhos de memorização do tema. Seu cérebro absorve estrutura visual 60 mil vezes mais rápido do que texto corrido.</p>
+        <span class="badge-exclusivo">🧠 Memorização acelerada</span>
+      </div>
+      <div class="dia-card">
+        <div class="step">3</div>
+        <h3>Caixas de Memorização</h3>
+        <p>As regras infalíveis para não errar na hora da prova. Técnicas comprovadas de mnemonics e bizus para destruir alternativas erradas.</p>
+        <span class="badge-exclusivo">🎯 Bizus que salvam pontos</span>
+      </div>
+      <div class="dia-card">
+        <div class="step">4</div>
+        <h3>Questões IDECAN</h3>
+        <p>Questões no padrão exato da banca — enunciado, alternativas, pegadinhas. Você treina como se fosse a prova real.</p>
+        <span class="badge-exclusivo">⚔️ Padrão IDECAN real</span>
+      </div>
+      <div class="dia-card">
+        <div class="step">5</div>
+        <h3>Gabarito Comentado</h3>
+        <p>Cada questão explicada do zero. Por que a certa está certa. Por que cada errada está errada. O raciocínio que a banca usou.</p>
+        <span class="badge-exclusivo">💡 Aprende o raciocínio</span>
+      </div>
+      <div class="dia-card">
+        <div class="step">6</div>
+        <h3>Revisão Estratégica</h3>
+        <p>Revisões periódicas do conteúdo anterior embutidas no cronograma — para combater a curva do esquecimento e fixar de verdade.</p>
+        <span class="badge-exclusivo">🔄 Memória de longo prazo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INCLUSO -->
+<section id="incluso">
+  <div class="container">
+    <div class="section-tag">📦 O que você recebe</div>
+    <div class="section-title">
+      <h2>Tudo que você precisa.<br>Nada que você não precisa.</h2>
+      <p>Sem inchaço de conteúdo. Sem enrolação. Só o que está no edital e o que a IDECAN vai cobrar.</p>
+    </div>
+    <div class="incluso-grid">
+      <div class="inc-item inc-destaque">
+        <span class="ico">📅</span>
+        <div><h4>Treinamentos Diários</h4><p>Um novo material todo dia cobrindo cada matéria do edital PMES 2026 — entregue direto no Google Sala de Aula.</p></div>
+      </div>
+      <div class="inc-item inc-destaque">
+        <span class="ico">🎯</span>
+        <div><h4>Questões no Padrão IDECAN</h4><p>Centenas de questões ao longo do curso no estilo exato da banca — com comentário completo de cada alternativa.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">🗺️</span>
+        <div><h4>Mapas Mentais Visuais</h4><p>Síntese visual de cada tema para memorização rápida e revisão no dia anterior à prova.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">🧠</span>
+        <div><h4>Técnicas de Memorização</h4><p>Bizus, mnemonics e regras infalíveis para eliminar alternativas erradas em segundos na prova.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">📋</span>
+        <div><h4>Resumos Estratégicos</h4><p>Resumo de cada tema com foco exato no que a IDECAN cobra — sem conteúdo desnecessário.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">🔄</span>
+        <div><h4>Revisões Periódicas</h4><p>Módulos de revisão estratégica embutidos no cronograma para combater o esquecimento e solidificar o aprendizado.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">📱</span>
+        <div><h4>Acesso pelo Celular</h4><p>Tudo disponível no Google Sala de Aula — você estuda de qualquer lugar, no seu ritmo, no transporte, no intervalo.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">💬</span>
+        <div><h4>Professor no Grupo</h4><p>Canal direto com o professor para tirar dúvidas sobre questões, conteúdo e estratégia de prova.</p></div>
+      </div>
+      <div class="inc-item">
+        <span class="ico">🏛️</span>
+        <div><h4>Todas as Matérias do Edital</h4><p>Língua Portuguesa, Matemática, Legislação, História, Geografia, Atualidades — todo o edital coberto.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- OBJEÇÕES -->
+<section id="objecoes">
+  <div class="container">
+    <div class="section-tag">❓ Dúvidas comuns</div>
+    <div class="section-title">
+      <h2>Antes de decidir, leia isso</h2>
+    </div>
+    <div class="objecao-list">
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>💰 "R$ 200 está caro. Não sei se vale."</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Vamos colocar em perspectiva: <strong>R$ 200 divididos pelos meses de preparação</strong> é menos do que qualquer aplicativo de streaming que você paga sem pensar. A diferença é que aqui o retorno é direto: você aprova na PMES, garante sua carreira, seu salário, sua segurança financeira para a vida toda. <strong>O custo de NÃO se preparar direito é perder mais um concurso e esperar mais 2, 3 anos pela próxima oportunidade.</strong> Aí sim fica caro.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>⏱️ "Não tenho muito tempo disponível para estudar."</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Esse método foi criado exatamente para quem tem rotina cheia. <strong>Cada treinamento pode ser feito em 30 a 60 minutos por dia</strong> — no almoço, no transporte, antes de dormir. A ciência comprova que sessões curtas e diárias são mais eficazes do que longas maratonas de fim de semana. Você não precisa de mais tempo. Precisa de mais direção.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>📚 "Já tenho apostila e videoaulas. Por que mudar?"</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Se o que você tem fosse suficiente, você já teria aprovado. <strong>Apostila genérica + videoaula passiva = o método com menor retorno científico comprovado.</strong> O Tropa de Elite não substitui o seu esforço — multiplica ele. É a diferença entre treinar em campo aberto e treinar com um coach que conhece o adversário e prepara você especificamente para vencer.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>🎯 "E se o conteúdo não for o que a banca cobra?"</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Todo material é construído <strong>sobre o edital oficial da PMES e o histórico de provas da IDECAN</strong>. Cada treinamento referencia o ponto do edital coberto. Não existe conteúdo "genérico" aqui — cada questão, cada bizu, cada técnica é direcionada para o padrão exato da banca que vai assinar a sua prova.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>🌐 "Como funciona o acesso? É online?"</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Sim, 100% online pelo <strong>Google Sala de Aula</strong> (app gratuito). Após confirmar o pagamento pelo WhatsApp <strong>(85) 99859-4643</strong>, você recebe o código da turma e já entra. Os treinamentos ficam disponíveis para você acessar quando quiser — no celular, tablet ou computador.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGÊNCIA -->
+<section id="urgencia">
+  <div class="container text-center">
+    <div class="urg-tag">⏰ Atenção — Prazo</div>
+    <h2>A turma começa em <strong class="text-ouro">06 de junho.</strong><br>As vagas são limitadas.</h2>
+    <p>Este não é um recurso de marketing vazio. A turma tem número fixo de alunos para garantir a qualidade do acompanhamento e do grupo. Quando fechar, fecha.</p>
+    <div class="vagas-bar-wrap mt-1">
+      <p class="vagas-label">🔴 78% das vagas já preenchidas</p>
+      <div class="vagas-bar"><div class="vagas-fill"></div></div>
+    </div>
+    <p style="font-size:.8rem;color:rgba(180,200,180,.5);margin-bottom:2rem">Dados baseados nas inscrições já confirmadas pelo WhatsApp</p>
+    <div class="hero-btns" style="justify-content:center">
+      <a href="https://pag.ae/81RpCTE65" target="_blank" class="btn-principal">🎖 GARANTIR MINHA VAGA — R$ 200</a>
+      <a href="https://wa.me/5585998594643" target="_blank" class="btn-wpp">💬 Tirar dúvidas antes</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL / PREÇO -->
+<section id="cta-final">
+  <div class="container text-center">
+    <div class="section-tag">🎖 Investimento</div>
+    <h2 style="font-size:clamp(1.6rem,3.5vw,2.5rem);font-weight:800;margin-bottom:.5rem">Uma decisão.<br>Uma carreira inteira.</h2>
+    <p style="color:rgba(200,215,200,.65);font-size:.95rem;max-width:500px;margin:0 auto">A PMES oferece estabilidade, salário, carreira e propósito. O investimento para chegar lá é esse:</p>
+    <div class="preco-box">
+      <div class="preco-de">De R$ 400,00</div>
+      <div class="preco-por"><sup>R$</sup> 200<sup style="font-size:1.2rem;vertical-align:super">,00</sup></div>
+      <div class="preco-parcela">💳 Ou parcele em até 12x no cartão</div>
+    </div>
+    <div class="cta-btns">
+      <a href="https://pag.ae/81RpCTE65" target="_blank" class="btn-principal" style="font-size:1.1rem;padding:1.1rem 2.5rem">🎖 QUERO ENTRAR NA TURMA DEFINITIVA</a>
+      <a href="https://wa.me/5585998594643" target="_blank" class="btn-wpp">💬 ENVIAR COMPROVANTE NO WHATSAPP</a>
+    </div>
+    <div class="cta-seguro">
+      <span class="seg-item">🔒 Pagamento 100% seguro</span>
+      <span class="seg-item">📱 Acesso imediato após confirmação</span>
+      <span class="seg-item">📅 Turma inicia 06/06</span>
+      <span class="seg-item">🎯 Material exclusivo PMES</span>
+    </div>
+    <div class="cta-garantia mt-2">
+      <h4>✅ Nossa Promessa</h4>
+      <p>Se você seguir o cronograma, resolver as questões diárias e aplicar os bizus — você chega na prova sabendo exatamente o que a IDECAN vai cobrar, como ela vai cobrar, e como responder. <strong>Método > Sorte.</strong> Constância > Maratona. Direção > Volume.</p>
+    </div>
+    <p style="margin-top:2.5rem;color:rgba(180,200,180,.5);font-size:.82rem">Após o pagamento, envie o comprovante para o WhatsApp <strong style="color:rgba(200,215,200,.7)">(85) 99859-4643</strong>.<br>O professor enviará o código da Turma Definitiva no Google Sala de Aula.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-tag text-center" style="display:block;text-align:center">❓ FAQ</div>
+    <div class="section-title text-center" style="text-align:center">
+      <h2>Perguntas frequentes</h2>
+    </div>
+    <div class="objecao-list" style="margin:0 auto">
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>📅 Quando começa exatamente a turma?</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          A Turma Definitiva inicia no dia <strong>06 de junho de 2026</strong>. Após confirmação do pagamento pelo WhatsApp, você recebe o acesso antecipado e pode baixar o app já preparado.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>📱 Precisa de computador ou funciona no celular?</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Funciona perfeitamente no celular pelo app <strong>Google Sala de Aula</strong> (gratuito, disponível para Android e iOS). Todo material é otimizado para leitura mobile.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>📬 Como confirmo minha inscrição após pagar?</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Realize o pagamento pelo link <strong>pag.ae/81RpCTE65</strong>, tire um print do comprovante e envie para o WhatsApp do professor: <strong>(85) 99859-4643</strong>. O acesso à turma é enviado em até 24 horas.
+        </div>
+      </div>
+      <div class="obj-item">
+        <div class="obj-pergunta" onclick="toggleObj(this)">
+          <span>🏛️ Quais matérias do edital são cobertas?</span><span class="ico">▼</span>
+        </div>
+        <div class="obj-resposta">
+          Todo o edital da PMES Soldado 2026: <strong>Língua Portuguesa, Matemática, Legislação (Estatuto e Regulamentos da PM-ES), História do Brasil e do Espírito Santo, Geografia, Noções de Direito e Atualidades</strong>. Um treinamento por dia, cobrindo todas as disciplinas de forma sistematizada.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>⚔️ Curso Tropa de Elite — PMES Soldado 2026 · Turma Definitiva inicia 06/06</p>
+    <p style="margin-top:.5rem">Dúvidas? <a href="https://wa.me/5585998594643" style="color:var(--ouro)">WhatsApp: (85) 99859-4643</a></p>
+  </div>
+</footer>
+
+<script>
+function toggleObj(el){
+  var resp = el.nextElementSibling;
+  var ico = el.querySelector('.ico');
+  if(resp.style.display==='block'){
+    resp.style.display='none';
+    ico.style.transform='rotate(0deg)';
+  } else {
+    resp.style.display='block';
+    ico.style.transform='rotate(180deg)';
+  }
+}
+</script>
+</body>
+</html>
